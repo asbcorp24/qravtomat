@@ -1,0 +1,9 @@
+server:
+  address: ${SERVER_ADDRESS}
+database:
+  url: ${DATABASE_URL}
+jwt:
+  secret: ${JWT_SECRET}
+  expires: ${JWT_EXPIRES}
+logger:
+  level: ${LOGGER_LEVEL}
