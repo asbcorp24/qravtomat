@@ -1,9 +1,15 @@
 server:
   address: ${SERVER_ADDRESS}
 database:
-  url: ${DATABASE_URL}
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: ""          # если у вас нет пароля
+  name: "marhkar"       # <- именно эта база
+  sslmode: "disable"
+
 jwt:
-  secret: ${JWT_SECRET}
-  expires: ${JWT_EXPIRES}
+  secret: "123"
+  expires: "24h"
 logger:
   level: ${LOGGER_LEVEL}
